@@ -1,0 +1,994 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pasupuleti Vyshnavi | Portfolio</title>
+    <style>
+        /* ========== GENERAL ========== */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:#f4f7fb;
+color:#333;
+line-height:1.6;
+}
+
+/* ========== HEADER ========== */
+
+header{
+position:sticky;
+top:0;
+width:100%;
+background:#0d6efd;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 8%;
+z-index:1000;
+box-shadow:0 3px 10px rgba(0,0,0,.2);
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+color:#fff;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:25px;
+font-weight:600;
+transition:.3s;
+}
+
+nav a:hover{
+color:#ffd43b;
+}
+
+/* ========== HERO ========== */
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:linear-gradient(135deg,#0d6efd,#5aa9ff);
+color:white;
+padding:20px;
+}
+
+.hero-content{
+max-width:700px;
+}
+
+.hero h1{
+font-size:55px;
+margin-bottom:20px;
+}
+
+.hero span{
+color:#ffd43b;
+}
+
+.hero h3{
+margin-bottom:20px;
+font-weight:500;
+}
+
+.hero p{
+font-size:18px;
+margin-bottom:30px;
+}
+
+.btn{
+display:inline-block;
+padding:15px 35px;
+background:white;
+color:#0d6efd;
+text-decoration:none;
+font-weight:bold;
+border-radius:8px;
+transition:.3s;
+}
+
+.btn:hover{
+background:#ffd43b;
+color:black;
+}
+
+/* ========== SECTIONS ========== */
+
+section{
+padding:80px 10%;
+}
+
+section h2{
+text-align:center;
+font-size:36px;
+color:#0d6efd;
+margin-bottom:40px;
+}
+
+/* ========== ABOUT ========== */
+
+#about p{
+max-width:900px;
+margin:auto;
+text-align:center;
+font-size:18px;
+}
+
+/* ========== SKILLS ========== */
+
+.skills{
+max-width:800px;
+margin:auto;
+}
+
+.skill{
+margin-bottom:25px;
+}
+
+.progress{
+width:100%;
+height:20px;
+background:#ddd;
+border-radius:20px;
+overflow:hidden;
+}
+
+.progress div{
+height:100%;
+border-radius:20px;
+}
+
+.html{
+width:95%;
+background:#ff5722;
+}
+
+.css{
+width:90%;
+background:#2196f3;
+}
+
+.js{
+width:85%;
+background:#ffd600;
+}
+
+.python{
+width:80%;
+background:#4caf50;
+}
+
+/* ========== PROJECTS ========== */
+
+.project-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:12px;
+box-shadow:0 8px 20px rgba(0,0,0,.15);
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card h3{
+margin-bottom:15px;
+color:#0d6efd;
+}
+
+.card p{
+color:#555;
+}
+/* ===============================
+   TO-DO SECTION
+==================================*/
+
+#todo{
+background:#ffffff;
+padding:80px 10%;
+text-align:center;
+}
+
+#taskInput{
+width:70%;
+padding:15px;
+font-size:16px;
+border:2px solid #0d6efd;
+border-radius:10px;
+outline:none;
+}
+
+#todo button{
+padding:15px 25px;
+background:#0d6efd;
+color:white;
+border:none;
+border-radius:10px;
+margin-left:10px;
+cursor:pointer;
+font-size:16px;
+transition:.3s;
+}
+
+#todo button:hover{
+background:#084298;
+}
+
+#taskList{
+margin-top:30px;
+list-style:none;
+}
+
+#taskList li{
+background:#eef4ff;
+padding:15px;
+margin-bottom:15px;
+border-radius:10px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+box-shadow:0 5px 10px rgba(0,0,0,.1);
+}
+
+#taskList button{
+background:red;
+padding:8px 15px;
+margin-left:10px;
+}
+
+/* ===============================
+   PRODUCT SECTION
+==================================*/
+
+#products{
+background:#f7f9fc;
+text-align:center;
+}
+
+select{
+padding:12px;
+margin:10px;
+border-radius:8px;
+border:2px solid #0d6efd;
+font-size:15px;
+}
+
+#productContainer{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+margin-top:40px;
+}
+
+.product{
+background:white;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 8px 20px rgba(0,0,0,.15);
+transition:.4s;
+}
+
+.product:hover{
+transform:translateY(-10px);
+}
+
+.product img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+
+.product h3{
+margin:15px;
+color:#0d6efd;
+}
+
+.product p{
+margin-bottom:12px;
+}
+
+/* ===============================
+   CONTACT
+==================================*/
+
+#contact{
+background:white;
+}
+
+form{
+max-width:650px;
+margin:auto;
+display:flex;
+flex-direction:column;
+}
+
+form input,
+form textarea{
+
+padding:15px;
+
+margin:12px 0;
+
+border-radius:10px;
+
+border:2px solid #ccc;
+
+font-size:16px;
+
+}
+
+form textarea{
+
+resize:none;
+
+}
+
+form button{
+
+padding:15px;
+
+background:#0d6efd;
+
+color:white;
+
+font-size:18px;
+
+border:none;
+
+border-radius:10px;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+form button:hover{
+
+background:#084298;
+
+}
+
+#msg{
+
+text-align:center;
+
+margin-top:20px;
+
+color:green;
+
+font-size:18px;
+
+}
+
+/* ===============================
+   FOOTER
+==================================*/
+
+footer{
+
+background:#0d6efd;
+
+color:white;
+
+text-align:center;
+
+padding:20px;
+
+font-size:16px;
+
+}
+
+/* ===============================
+   RESPONSIVE
+==================================*/
+
+@media(max-width:768px){
+
+header{
+
+flex-direction:column;
+
+padding:20px;
+
+}
+
+nav{
+
+margin-top:15px;
+
+}
+
+nav a{
+
+display:block;
+
+margin:10px 0;
+
+}
+
+.hero h1{
+
+font-size:36px;
+
+}
+
+.hero p{
+
+font-size:16px;
+
+}
+
+#taskInput{
+
+width:100%;
+
+margin-bottom:15px;
+
+}
+
+#todo button{
+
+width:100%;
+
+margin-left:0;
+
+}
+
+section{
+
+padding:60px 5%;
+
+}
+
+}
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">Vyshnavi</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#todo">To-Do</a>
+        <a href="#products">Products</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- Hero -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <h1>Hello, I'm <span>Pasupuleti Vyshnavi</span></h1>
+
+        <h3>Computer Science Student | Web Developer</h3>
+
+        <p>
+            Passionate about HTML, CSS, JavaScript and Python.
+            I love creating modern, responsive websites and learning new technologies.
+        </p>
+
+        <a href="#projects" class="btn">View My Work</a>
+
+    </div>
+
+</section>
+
+<!-- About -->
+
+<section id="about">
+
+<h2>About Me</h2>
+
+<p>
+
+I am a Computer Science student with a passion for web development.
+
+I enjoy building responsive websites, learning JavaScript, Python, AI and creating beautiful user interfaces.
+
+</p>
+
+</section>
+
+<!-- Skills -->
+
+<section id="skills">
+
+<h2>Skills</h2>
+
+<div class="skills">
+
+<div class="skill">
+<h3>HTML</h3>
+<div class="progress"><div class="html"></div></div>
+</div>
+
+<div class="skill">
+<h3>CSS</h3>
+<div class="progress"><div class="css"></div></div>
+</div>
+
+<div class="skill">
+<h3>JavaScript</h3>
+<div class="progress"><div class="js"></div></div>
+</div>
+
+<div class="skill">
+<h3>Python</h3>
+<div class="progress"><div class="python"></div></div>
+</div>
+
+</div>
+
+</section>
+
+<!-- Projects -->
+
+<section id="projects">
+
+<h2>Projects</h2>
+
+<div class="project-container">
+
+<div class="card">
+
+<h3>Portfolio Website</h3>
+
+<p>
+
+Responsive portfolio using HTML, CSS and JavaScript.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>To-Do List</h3>
+
+<p>
+
+Task manager with Local Storage support.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Product Listing</h3>
+
+<p>
+
+Filtering and Sorting products using JavaScript.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- To Do -->
+
+<section id="todo">
+
+<h2>To-Do List</h2>
+
+<input
+type="text"
+id="taskInput"
+placeholder="Enter your task">
+
+<button onclick="addTask()">Add Task</button>
+
+<ul id="taskList"></ul>
+
+</section>
+
+<!-- Product Listing -->
+
+<section id="products">
+
+<h2>Products</h2>
+
+<select id="categoryFilter">
+
+<option value="all">All Categories</option>
+
+<option value="Laptop">Laptop</option>
+
+<option value="Phone">Phone</option>
+
+<option value="Watch">Watch</option>
+
+</select>
+
+<select id="sortOption">
+
+<option value="default">Sort By</option>
+
+<option value="low">Price Low-High</option>
+
+<option value="high">Price High-Low</option>
+
+<option value="rating">Rating</option>
+
+</select>
+
+<div id="productContainer"></div>
+
+</section>
+
+<!-- Contact -->
+
+<section id="contact">
+
+<h2>Contact Me</h2>
+
+<form id="contactForm">
+
+<input
+type="text"
+placeholder="Your Name"
+required>
+
+<input
+type="email"
+placeholder="Email"
+required>
+
+<textarea
+rows="5"
+placeholder="Message"
+required></textarea>
+
+<button type="submit">
+Send Message
+</button>
+
+</form>
+
+<p id="msg"></p>
+
+</section>
+
+<footer>
+
+<p>© 2026 Pasupuleti Vyshnavi | All Rights Reserved</p>
+
+</footer>
+
+<script>
+
+/* I will give all JavaScript here */
+// =============================
+// Smooth Scroll
+// =============================
+
+function scrollToSection() {
+    document.getElementById("projects").scrollIntoView({
+        behavior: "smooth"
+    });
+}
+
+// =============================
+// Contact Form
+// =============================
+
+const contactForm = document.getElementById("contactForm");
+
+if(contactForm){
+
+contactForm.addEventListener("submit",function(e){
+
+e.preventDefault();
+
+document.getElementById("msg").innerHTML="✅ Message Sent Successfully!";
+
+this.reset();
+
+});
+
+}
+
+// =============================
+// TO-DO LIST
+// =============================
+
+let tasks = JSON.parse(localStorage.getItem("tasks")) || [];
+
+function saveTasks(){
+
+localStorage.setItem("tasks",JSON.stringify(tasks));
+
+}
+
+function addTask(){
+
+let input=document.getElementById("taskInput");
+
+if(input.value.trim()==""){
+
+alert("Please enter a task.");
+
+return;
+
+}
+
+tasks.push({
+
+text:input.value,
+
+completed:false
+
+});
+
+input.value="";
+
+saveTasks();
+
+displayTasks();
+
+}
+
+function displayTasks(){
+
+const list=document.getElementById("taskList");
+
+list.innerHTML="";
+
+tasks.forEach((task,index)=>{
+
+const li=document.createElement("li");
+
+const span=document.createElement("span");
+
+span.innerHTML=task.completed
+? "<del>"+task.text+"</del>"
+: task.text;
+
+span.style.cursor="pointer";
+
+span.onclick=function(){
+
+tasks[index].completed=!tasks[index].completed;
+
+saveTasks();
+
+displayTasks();
+
+};
+
+const del=document.createElement("button");
+
+del.innerHTML="Delete";
+
+del.onclick=function(){
+
+tasks.splice(index,1);
+
+saveTasks();
+
+displayTasks();
+
+};
+
+li.appendChild(span);
+
+li.appendChild(del);
+
+list.appendChild(li);
+
+});
+
+}
+
+displayTasks();
+
+// =============================
+// PRODUCTS
+// =============================
+
+const products=[
+
+{
+
+name:"Dell Laptop",
+
+category:"Laptop",
+
+price:65000,
+
+rating:4.5,
+
+image:"https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=600"
+
+},
+
+{
+
+name:"HP Laptop",
+
+category:"Laptop",
+
+price:55000,
+
+rating:4.2,
+
+image:"https://images.unsplash.com/photo-1517336714739-489689fd1ca8?w=600"
+
+},
+
+{
+
+name:"iPhone 15",
+
+category:"Phone",
+
+price:79999,
+
+rating:4.9,
+
+image:"https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600"
+
+},
+
+{
+
+name:"Samsung Galaxy",
+
+category:"Phone",
+
+price:45999,
+
+rating:4.4,
+
+image:"https://images.unsplash.com/photo-1580910051074-3eb694886505?w=600"
+
+},
+
+{
+
+name:"Apple Watch",
+
+category:"Watch",
+
+price:39999,
+
+rating:4.8,
+
+image:"https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600"
+
+},
+
+{
+
+name:"Noise Smart Watch",
+
+category:"Watch",
+
+price:4999,
+
+rating:4.1,
+
+image:"https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=600"
+
+}
+
+];
+
+const productContainer=document.getElementById("productContainer");
+
+function displayProducts(list){
+
+if(!productContainer) return;
+
+productContainer.innerHTML="";
+
+list.forEach(product=>{
+
+productContainer.innerHTML+=`
+
+<div class="product">
+
+<img src="${product.image}" alt="${product.name}">
+
+<h3>${product.name}</h3>
+
+<p><b>Category:</b> ${product.category}</p>
+
+<p><b>Price:</b> ₹${product.price}</p>
+
+<p><b>Rating:</b> ⭐ ${product.rating}</p>
+
+</div>
+
+`;
+
+});
+
+}
+
+displayProducts(products);
+
+// =============================
+// FILTER & SORT
+// =============================
+
+function filterProducts(){
+
+let filtered=[...products];
+
+const category=document.getElementById("categoryFilter").value;
+
+const sort=document.getElementById("sortOption").value;
+
+if(category!="all"){
+
+filtered=filtered.filter(product=>product.category===category);
+
+}
+
+if(sort=="low"){
+
+filtered.sort((a,b)=>a.price-b.price);
+
+}
+
+else if(sort=="high"){
+
+filtered.sort((a,b)=>b.price-a.price);
+
+}
+
+else if(sort=="rating"){
+
+filtered.sort((a,b)=>b.rating-a.rating);
+
+}
+
+displayProducts(filtered);
+
+}
+
+document.getElementById("categoryFilter").addEventListener("change",filterProducts);
+
+document.getElementById("sortOption").addEventListener("change",filterProducts);
+
+</script>
+
+</body>
+</html>
